@@ -2,6 +2,25 @@
  "schema": 1,
  "records": [
   {
+   "id": "vrc-walk-preflight-and-independent-scoring-20261229",
+   "title": "実機歩行スキャンの準備と独立採点",
+   "title_en": "Walking scan preflight and independent scoring",
+   "date": "2026-12-29",
+   "category": "自律制御",
+   "tags": [
+    "VRChat",
+    "歩行スキャン",
+    "3Dメッシュ",
+    "OSCQuery",
+    "比較実験"
+   ],
+   "status": "実機静止・隔離採点検証済み",
+   "version": "v0.1 実験報告",
+   "abstract": "K16 OSC接地20/20・P95 6.93 ms、操作室P95 38.71 ms。独立採点器93回帰、合成3周検出。実歩行0周、面精度・全域カバー率未測定。",
+   "path": "reports/2026-12-29-vrc-walk-preflight-and-independent-scoring.md",
+   "evidence": "K16実機静止20件、合成3周、93回帰"
+  },
+  {
    "id": "vrc-tev-decision-local-benchmark-20261229",
    "title": "K16でのルールとTev1の行動選択速度比較",
    "title_en": "Local Tev1 and rule-based decision benchmark",
