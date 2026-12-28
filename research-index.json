@@ -1,0 +1,18 @@
+{
+ "schema": 1,
+ "records": [
+  {
+   "id": "vrc-character-control-20261228",
+   "title": "VRChatキャラクターの境界回避・位置復帰",
+   "title_en": "Boundary avoidance and relocalization for an autonomous VRChat character",
+   "date": "2026-12-28",
+   "category": "自律制御",
+   "tags": ["強化学習", "VRChat", "空間認識", "Q-learning", "衝突回避"],
+   "status": "検証中",
+   "version": "暫定報告",
+   "abstract": "公式OSCによる監督下の実機検証、保存画像の照合学習、合成環境でのキャラクター制御と停止境界を分離して評価する。ロスト時のリスポーン復帰を研究する。",
+   "path": "reports/2026-12-28-vrc-character-control.md",
+   "evidence": "実機・オフライン再生・合成シミュレーション"
+  }
+ ]
+}
