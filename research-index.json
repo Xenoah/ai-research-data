@@ -2,6 +2,44 @@
  "schema": 1,
  "records": [
   {
+   "id": "vrc-menu-goals-comparison-20261228",
+   "title": "VRChat自律エージェントのメニュー再認識と目的切り替え",
+   "title_en": "Menu recognition and goal arbitration comparison",
+   "date": "2026-12-28",
+   "category": "自律制御",
+   "tags": [
+    "VRChat",
+    "メニュー認識",
+    "目的選択",
+    "追従",
+    "比較実験"
+   ],
+   "status": "合成試験済み・実機未検証",
+   "version": "v0.1 比較実験",
+   "abstract": "合成72画面でHUDと中央矛盾時保留の正答56/72、危険誤認0/48。追従14条件、会話切替6条件を比較。実ゲーム入力・音声認識未検証。",
+   "path": "reports/2026-12-28-vrc-menu-goals-comparison.md",
+   "evidence": "合成画像72件、固定シナリオ20件"
+  },
+  {
+   "id": "vrc-observed-autonomy-comparison-20261228",
+   "title": "VRChat自律エージェントの探索選択と危険検出",
+   "title_en": "Observed autonomy and hazard-detection configuration comparison",
+   "date": "2026-12-28",
+   "category": "自律制御",
+   "tags": [
+    "VRChat",
+    "Raycast",
+    "OSC",
+    "視覚認識",
+    "比較実験"
+   ],
+   "status": "合成試験済み・実機未検証",
+   "version": "v0.1 比較実験",
+   "abstract": "25件の合成条件で視覚単独76%、OSC併用84%、Raycast併用92%。構成別の危険提案、誤停止、判断P95を比較。実モデル推論とゲーム動作は未検証。",
+   "path": "reports/2026-12-28-vrc-observed-autonomy-comparison.md",
+   "evidence": "固定合成25件・9構成・各800回計時"
+  },
+  {
    "id": "vrc-hybrid-localisation-20261228",
    "title": "公式OSCと画像認識のハイブリッド自己位置推定",
    "title_en": "Hybrid visual localisation with official OSC feedback",
