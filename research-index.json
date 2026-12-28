@@ -2,6 +2,44 @@
  "schema": 1,
  "records": [
   {
+   "id": "vrc-tev-decision-local-benchmark-20261229",
+   "title": "K16でのルールとTev1の行動選択速度比較",
+   "title_en": "Local Tev1 and rule-based decision benchmark",
+   "date": "2026-12-29",
+   "category": "自律制御",
+   "tags": [
+    "VRChat",
+    "Tev1",
+    "LLM",
+    "比較実験",
+    "実推論"
+   ],
+   "status": "K16実推論・合成状態の比較済み",
+   "version": "v0.1 実験報告",
+   "abstract": "48合成条件でルール46/48、Tev1単独7択は全期限超過、同点Tev1併用48/48・P95 502 ms。同点交互選択も48/48・0.035 ms（事後対照）。実歩行・同時負荷未検証。",
+   "path": "reports/2026-12-29-vrc-tev-decision-local-benchmark.md",
+   "evidence": "K16実推論48件・追加同点24件・2択48件、320回帰"
+  },
+  {
+   "id": "vrc-sdk-robot-persistence-and-osc-fixture-20261229",
+   "title": "VRChat公式SDK RobotのRaycast保存・OSC照合検証",
+   "title_en": "SDK Robot Raycast persistence and OSC fixture verification",
+   "date": "2026-12-29",
+   "category": "自律制御",
+   "tags": [
+    "VRChat",
+    "Raycast",
+    "OSC",
+    "Unity",
+    "SDK"
+   ],
+   "status": "実機Unity保存検証・合成OSC済み",
+   "version": "v0.1 実験報告",
+   "abstract": "公式Robot複製の7本・21ローカル項目を別Unityプロセスで確認。元資産206件変更なし。合成OSC10条件中6利用・4保留。VRChat実受信・歩行未検証。",
+   "path": "reports/2026-12-29-vrc-sdk-robot-persistence-and-osc-fixture.md",
+   "evidence": "K16 Unity 2022.3.22f1 SDK 3.10.7、合成OSC10件、回帰試験"
+  },
+  {
    "id": "vrc-hud-reuse-20261229",
    "title": "有効な画面校正の再利用と重複確認の削減",
    "title_en": "HUD calibration reuse and duplicate confirmation reduction",
