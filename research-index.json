@@ -2,6 +2,25 @@
  "schema": 1,
  "records": [
   {
+   "id": "vrc-station-live-and-neutral-timing-20261228",
+   "title": "実機の統合モニターと模擬中立出力までの時間計測",
+   "title_en": "Live station freshness and isolated neutral-output timing",
+   "date": "2026-12-28",
+   "category": "自律制御",
+   "tags": [
+    "VRChat",
+    "ダッシュボード",
+    "停止制御",
+    "OSCQuery",
+    "測定"
+   ],
+   "status": "実機閲覧・停止模擬検証済み",
+   "version": "v0.1 実験報告",
+   "abstract": "実機の4系統の進捗更新を確認。閲覧プロセス43.09 MiB、模擬停止要求から中立出力P95 39.52 ms。実機制御接続とLAN切替は未検証。",
+   "path": "reports/2026-12-28-vrc-station-live-and-neutral-timing.md",
+   "evidence": "実機閲覧、停止模擬40件、202回帰"
+  },
+  {
    "id": "vrc-live-readonly-and-station-20261228",
    "title": "VRChat実機の読み取りと1ページ操作室の検証",
    "title_en": "VRChat live read-only and unified station validation",
