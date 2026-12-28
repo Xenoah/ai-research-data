@@ -2,6 +2,42 @@
  "schema": 1,
  "records": [
   {
+   "id": "vrc-hud-reuse-20261229",
+   "title": "有効な画面校正の再利用と重複確認の削減",
+   "title_en": "HUD calibration reuse and duplicate confirmation reduction",
+   "date": "2026-12-29",
+   "category": "自律制御",
+   "tags": [
+    "VRChat",
+    "校正",
+    "観測",
+    "比較実験"
+   ],
+   "status": "隔離試験済み・実機再利用未検証",
+   "version": "v0.1 実験報告",
+   "abstract": "有効な同一セッション・本人許可で校正確認2→0回。初回確認2回を維持、隔離19試験追加・301回帰。実機短縮時間と歩行は未検証。",
+   "path": "reports/2026-12-29-vrc-hud-reuse.md",
+   "evidence": "模擬操作比較、301回帰、実機起動確認モード"
+  },
+  {
+   "id": "vrc-lan-observation-20261228",
+   "title": "共有操作画面と時間制限付きワールド観測",
+   "title_en": "Time-limited LAN world observation",
+   "date": "2026-12-28",
+   "category": "自律制御",
+   "tags": [
+    "VRChat",
+    "LAN",
+    "観測許可",
+    "状態遷移"
+   ],
+   "status": "隔離操作・回帰試験済み",
+   "version": "v0.1 実験報告",
+   "abstract": "事前許可なしの観測拒否、期限内の追加確認0、10操作、2区間を隔離試験。回帰282件。実機は読み取りのみ、観測開始・歩行未検証。",
+   "path": "reports/2026-12-28-vrc-lan-observation.md",
+   "evidence": "隔離Chrome、282回帰、実機閲覧"
+  },
+  {
    "id": "vrc-walking-scan-20261228",
    "title": "歩行を伴うワールドスキャンのセンサー比較",
    "title_en": "Walking world scan sensor comparison",
