@@ -1,0 +1,10 @@
+*
+!README.md
+!index.html
+!research-index.json
+!templates/
+!templates/*.md
+!reports/
+!reports/*.md
+!reports/*.csv
+!.gitignore
