@@ -2,6 +2,25 @@
  "schema": 1,
  "records": [
   {
+   "id": "vrc-walking-scan-20261228",
+   "title": "歩行を伴うワールドスキャンのセンサー比較",
+   "title_en": "Walking world scan sensor comparison",
+   "date": "2026-12-28",
+   "category": "自律制御",
+   "tags": [
+    "VRChat",
+    "OSCQuery",
+    "画像認識",
+    "3Dスキャン",
+    "比較実験"
+   ],
+   "status": "合成移動判定・実機静止確認済み",
+   "version": "v0.1 実験報告",
+   "abstract": "未使用合成44試行で視覚単独・OSC単独28/44、従来併用41/44、改良併用44/44。前進と旋回を区別、P95 103.81 ms（処理のみ）。実機は静止0誤加算、実機歩行・全域スキャン未検証。",
+   "path": "reports/2026-12-28-vrc-walking-scan.md",
+   "evidence": "合成44試行、調整32試行、実機静止、270回帰"
+  },
+  {
    "id": "vrc-shared-controls-and-standby-recovery-20261228",
    "title": "LAN操作と緊急停止から待機への復帰",
    "title_en": "LAN shared controls and recovery to standby",
