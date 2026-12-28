@@ -2,6 +2,44 @@
  "schema": 1,
  "records": [
   {
+   "id": "vrc-live-readonly-and-station-20261228",
+   "title": "VRChat実機の読み取りと1ページ操作室の検証",
+   "title_en": "VRChat live read-only and unified station validation",
+   "date": "2026-12-28",
+   "category": "自律制御",
+   "tags": [
+    "VRChat",
+    "OSCQuery",
+    "WGC",
+    "モニター",
+    "停止制御"
+   ],
+   "status": "受信実機・操作模擬検証済み",
+   "version": "v0.1 実験報告",
+   "abstract": "実機静止視点6画面・OSCQuery6回、更新源の鮮度を比較。模擬操作室の停止応答と認証を測定。実際のゲーム入力・停止・Raycast受信・モデル推論は未検証。",
+   "path": "reports/2026-12-28-vrc-live-readonly-and-station.md",
+   "evidence": "実機受信、模擬操作、192回帰"
+  },
+  {
+   "id": "vrc-holdout-and-sessions-20261228",
+   "title": "自律エージェントの未使用条件での比較と長期セッション",
+   "title_en": "Autonomous agent holdout and long-session comparison",
+   "date": "2026-12-28",
+   "category": "自律制御",
+   "tags": [
+    "VRChat",
+    "ホールドアウト",
+    "Raycast",
+    "自主探索",
+    "比較実験"
+   ],
+   "status": "合成試験済み・実機未検証",
+   "version": "v0.2 比較実験",
+   "abstract": "未使用192条件で四構成を比較し、危険時の前進案が96件中88→32に減少。各876判断の長期合成試験と経験の誤加算防止を評価。死角の未検出と実機未検証を記載。",
+   "path": "reports/2026-12-28-vrc-holdout-and-sessions.md",
+   "evidence": "合成192条件、144画面、各876判断"
+  },
+  {
    "id": "vrc-menu-goals-comparison-20261228",
    "title": "VRChat自律エージェントのメニュー再認識と目的切り替え",
    "title_en": "Menu recognition and goal arbitration comparison",
