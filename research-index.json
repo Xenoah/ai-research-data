@@ -2,12 +2,37 @@
  "schema": 1,
  "records": [
   {
+   "id": "vrc-hybrid-localisation-20261228",
+   "title": "公式OSCと画像認識のハイブリッド自己位置推定",
+   "title_en": "Hybrid visual localisation with official OSC feedback",
+   "date": "2026-12-28",
+   "category": "自律制御",
+   "tags": [
+    "VRChat",
+    "OSCQuery",
+    "Raycast",
+    "空間認識",
+    "デッドレコニング"
+   ],
+   "status": "部分検証済み",
+   "version": "v0.1 実験報告",
+   "abstract": "実機で速度・接地の読み取りを確認し、視覚遮断時の相対位置推定と再認識を検証。UnityのRaycastによる距離・XYZ・法線の基準測定を121件実行した。",
+   "path": "reports/2026-12-28-vrc-hybrid-localisation.md",
+   "evidence": "実機・人工視覚遮断・Unity物理検証"
+  },
+  {
    "id": "vrc-character-control-20261228",
    "title": "VRChatキャラクターの境界回避・位置復帰",
    "title_en": "Boundary avoidance and relocalization for an autonomous VRChat character",
    "date": "2026-12-28",
    "category": "自律制御",
-   "tags": ["強化学習", "VRChat", "空間認識", "Q-learning", "衝突回避"],
+   "tags": [
+    "強化学習",
+    "VRChat",
+    "空間認識",
+    "Q-learning",
+    "衝突回避"
+   ],
    "status": "検証中",
    "version": "暫定報告",
    "abstract": "公式OSCによる監督下の実機検証、保存画像の照合学習、合成環境でのキャラクター制御と停止境界を分離して評価する。ロスト時のリスポーン復帰を研究する。",
