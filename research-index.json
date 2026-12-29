@@ -2,6 +2,25 @@
  "schema": 1,
  "records": [
   {
+   "id": "vrc-hub-hud-registration-preview-20261229",
+   "title": "画面登録の2段階確認と再試行を総合操作室で試す",
+   "title_en": "Isolated two-stage HUD registration and retry preview",
+   "date": "2026-12-29",
+   "category": "自律制御",
+   "tags": [
+    "VRChat",
+    "Hub",
+    "画面登録",
+    "再試行",
+    "操作UI"
+   ],
+   "status": "隔離試験済み・実機登録未検証",
+   "version": "v0.1 実験報告",
+   "abstract": "隔離119回帰合格。仮想時計で2段階1秒切替14→2.24秒、2枚目失敗の再試行28→9.24秒、別窓3→0。期限直前の切替は保留。実機画面取得・ゲーム入力0件。",
+   "path": "reports/2026-12-29-vrc-hub-hud-registration-preview.md",
+   "evidence": "模擬5条件・119回帰・表示例3枚"
+  },
+  {
    "id": "vrc-hub-live-cutover-and-guard-20261229",
    "title": "総合操作室の実機切替と監督待機",
    "title_en": "Live Hub cutover and guarded autonomous decisions",
