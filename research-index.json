@@ -2,6 +2,25 @@
  "schema": 1,
  "records": [
   {
+   "id": "vrc-hub-lan-flow-and-handoff-20261229",
+   "title": "K16総合操作室・処理ノードと監督スキャン",
+   "title_en": "Unified K16 Hub and supervised scan handoff",
+   "date": "2026-12-29",
+   "category": "自律制御",
+   "tags": [
+    "VRChat",
+    "LAN",
+    "操作室",
+    "可視化",
+    "統合"
+   ],
+   "status": "実機表示・隔離操作検証済み",
+   "version": "v0.1 実験報告",
+   "abstract": "15ノード・8機能を統合。実機接地応答4.727 ms、状態取得39 ms（単発）。180回帰、隔離14要求成功。追加機能は次回通常起動から。実歩行未検証。",
+   "path": "reports/2026-12-29-vrc-hub-lan-flow-and-handoff.md",
+   "evidence": "K16実機画面、180回帰、隔離ブラウザ14要求"
+  },
+  {
    "id": "vrc-walk-preflight-and-independent-scoring-20261229",
    "title": "実機歩行スキャンの準備と独立採点",
    "title_en": "Walking scan preflight and independent scoring",
